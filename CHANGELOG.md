@@ -13,6 +13,28 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [Unreleased]
+
+Instruction files only: places where two shipped files told the agent different things.
+
+### Changed
+
+- **Creating a file no longer asks first.** `behavioral.md` listed "create or delete any file or folder outside `memory/`" under Ask first, while `decision-protocol.md` says to act on anything local and reversible. The rule file wins, so every new file meant a question. Deleting outside `memory/` still asks, and so does changing `CLAUDE.md`, `.claude/rules/`, `.claude/docs/` or `settings.json`. Claude Code's own permission prompts are unaffected.
+- **"Approval does not carry to the next one" now covers irreversible or outward-facing actions only.** It read as covering every action, which contradicted the scoped grants described in `decision-protocol.md`.
+
+### Fixed
+
+- **`/create-skill` and `/extend` filled in tables that `/setup` forbids.** Both added new skills to a Skills table in `CLAUDE.md`, and `/extend` added MCP servers to a Tools & Integrations table. Skills and MCP tools are discovered by the harness, so those steps are gone, and so is a leftover mention of the Skills table in `/setup` itself.
+- **All five example `CLAUDE.md` files carried those tables.** Removed. The example READMEs keep their lists, since they are written for people.
+- **`/extend` did not list new hooks anywhere.** It now adds a row to the Hooks table in `CLAUDE.md`, the only inventory of what runs automatically.
+- **`context: inline` was still shown as valid** in the three READMEs, `CONTRIBUTING.md`, the starter block of `SKILL-TEMPLATE.md`, `task-automation-example.md` and the developer example, although v2.1.0 had documented that it is not.
+
+### Updating an existing setup
+
+Optional. Copy `templates/rules/behavioral.md` over `.claude/rules/behavioral.md` (keep your own edits to the Communication section), and delete any skills or tools/MCP table from your `CLAUDE.md`.
+
+---
+
 ## [2.1.0] - 2026-11-03
 
 ALBA v2.0.0 was verified against Claude Code v2.1.220. Ninety-seven releases later, a re-audit against v2.1.317 found the same class of failure v2.0.0 was released to fix: hooks with correct event names and correct wiring that did nothing. Three of the eight shipped hooks printed text on events that send plain stdout to the debug log. This release removes or re-routes them, closes six medium-severity security gaps, and teaches `tools/doctor.sh` to catch the silent-output class by running every hook for real.
