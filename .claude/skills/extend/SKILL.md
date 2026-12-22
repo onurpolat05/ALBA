@@ -40,8 +40,7 @@ Types:
    The `description` is the only field that decides whether the skill fires at the right moment —
    a bare one-line summary will not trigger reliably. Full field reference:
    `templates/skills/SKILL-TEMPLATE.md`.
-4. Add to CLAUDE.md Skills table
-5. Test immediately
+4. Test immediately
 
 ### Hooks
 

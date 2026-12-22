@@ -1,6 +1,6 @@
 ---
 name: create-skill
-description: Create one new skill end to end - asks about purpose, trigger phrases, tools and context, then writes .claude/skills/<name>/SKILL.md with valid frontmatter and registers it in CLAUDE.md. Use when user says "create a skill", "make a slash command for this", "turn this workflow into a skill", "new skill for X". Do NOT use for hooks, rules or MCP integrations (use /extend), and do NOT use to change an existing skill - edit that SKILL.md directly.
+description: Create one new skill end to end - asks about purpose, trigger phrases, tools and context, then writes .claude/skills/<name>/SKILL.md with valid frontmatter. Use when user says "create a skill", "make a slash command for this", "turn this workflow into a skill", "new skill for X". Do NOT use for hooks, rules or MCP integrations (use /extend), and do NOT use to change an existing skill - edit that SKILL.md directly.
 effort: medium
 argument-hint: "[skill-name]"
 allowed-tools: [Read, Write, Edit, AskUserQuestion]
@@ -100,15 +100,7 @@ whether to invoke the skill — the body is loaded *after* the decision is made.
 "Create weekly reports" will not fire; one that names the phrases and the boundary will.
 `description` and `when_to_use` together are capped at **1,536 characters**.
 
-### Step 4: Update CLAUDE.md
-
-Add entry to the Skills table in CLAUDE.md:
-
-```markdown
-| /[name] | [Description] | [main/fork] |
-```
-
-### Step 5: Test
+### Step 4: Test
 
 Run the new skill with a test input and verify it works.
 

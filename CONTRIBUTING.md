@@ -76,7 +76,7 @@ Add new skill templates under `templates/skills/`. Use frontmatter format:
 ---
 name: skill-name
 description: What it does. Use when user says "x", "y". Do NOT use for z.
-context: fork              # fork = subagent, inline = main conversation
+context: fork              # fork = subagent; omit = main conversation
 background: false          # fork only - wait for the result in this turn
 allowed-tools: [Read, Write, Bash]
 ---

@@ -218,7 +218,7 @@ allowed-tools: [Read, Write, Glob, Grep, WebSearch, WebFetch]
 ---
 ```
 
-`context: fork` = aufwändige Aufgaben laufen als Subagents. `context: inline` = schnelle Aufgaben in der Hauptkonversation.
+`context: fork` = aufwändige Aufgaben laufen als Subagents. Ohne `context`-Feld läuft der Skill in der Hauptkonversation, passend für schnelle Aufgaben.
 
 **Die `background`-Falle.** Seit Claude Code v2.1.218 gilt bei `context: fork` standardmäßig `background: true` — der Subagent läuft losgelöst, und sein Ergebnis kommt nicht in dem Turn zurück, der ihn aufgerufen hat. Jeder Fork-Skill, der vor dieser Version geschrieben wurde, hat sein Verhalten geändert, ohne dass sich eine einzige Zeile geändert hätte. ALBAs `/research` und `/reflect` setzen `background: false` explizit, denn wer eine Frage stellt, erwartet die Antwort jetzt. Genau deshalb liegt ALBAs Minimum bei v2.1.218.
 

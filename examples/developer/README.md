@@ -38,7 +38,6 @@ developer/
 ## Key Features
 
 ### 1. ALBA Template Format (CLAUDE.md)
-- Skill frontmatter (`name`, `description`, `context`, `background`, `effort`, `allowed-tools`)
 - Hooks table (6 event handlers)
 - Rules auto-loaded from `.claude/rules/`
 - Progressive disclosure for efficient context loading
@@ -47,7 +46,7 @@ developer/
 ### 2. Skills (`.claude/skills/`)
 Skills are custom capabilities with metadata. Each skill has:
 - A `SKILL.md` file with YAML frontmatter
-- `context: fork` (runs as subagent) or `context: inline` (runs in main context)
+- `context: fork` (runs as subagent) or no `context` field (runs in main context)
 - `allowed-tools` to restrict tool access
 
 Available skills in this example:

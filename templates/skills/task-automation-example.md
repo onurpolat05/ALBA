@@ -15,7 +15,6 @@ from the conversation, without switching tools.
 ---
 name: task
 description: Create, update, move or organize tasks in the connected task manager (Trello/Notion/Linear). Use when user says "add task", "create a card", "move X to done", "what's on my board", "organize my tasks". Do NOT use for ALBA's own local todo file (edit memory/state/todo.md directly) and do NOT use for bulk deletion or archiving without explicit confirmation.
-context: inline
 effort: low
 argument-hint: "<action> <task name> [to <list>]"
 allowed-tools: [Read, Write, AskUserQuestion, mcp__trello__*]
@@ -25,7 +24,7 @@ allowed-tools: [Read, Write, AskUserQuestion, mcp__trello__*]
 | Line | Why |
 |------|-----|
 | `description` | The `Do NOT use` clause is doing real work here: without it, this skill and ALBA's local `memory/state/todo.md` both look like "the place tasks go" and Claude picks one at random |
-| `context: inline` | Two reasons. The operations are short — there is nothing to isolate. And it needs `AskUserQuestion` to confirm destructive changes, which a fork cannot do |
+| `context` left out | Two reasons. The operations are short — there is nothing to isolate. And it needs `AskUserQuestion` to confirm destructive changes, which a fork cannot do |
 | `effort: low` | Parsing "add X to Today" and calling one MCP tool is not reasoning-heavy |
 | `argument-hint` | Makes the shape of the command visible before the user types it |
 | `allowed-tools` | Local file tools plus the one MCP namespace this skill needs — not every MCP server that happens to be connected |

@@ -52,20 +52,6 @@ Detailed preferences: `memory/knowledge/preferences.md`
 
 ---
 
-## Skills
-
-| Skill | Purpose | Context |
-|-------|---------|---------|
-| `/start` | Begin session, load priorities and deadlines | main |
-| `/end` | End session, save state, create daily log | main |
-| `/pulse` | Quick overview across all projects | main |
-| `/research` | Market research, competitor analysis | fork |
-| `/weekly-review` | Weekly business review and planning | main |
-| `/extend` | Add new features | main |
-| `/reflect` | Cross-session pattern analysis | fork |
-
----
-
 ## Hooks
 
 Automated responses to Claude Code events. Wired in `.claude/settings.json`, scripts in `.claude/hooks/`.

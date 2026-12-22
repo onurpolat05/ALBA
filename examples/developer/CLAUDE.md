@@ -51,35 +51,9 @@ Three-tier architecture - update as you work:
 - Session end -> create `memory/daily/YYYY-MM-DD.md`
 
 **Ask first** (needs user approval):
-- Creating new files/folders
+- Deleting files/folders outside `memory/`
 - Modifying CLAUDE.md or .claude/docs/
 - Adding/removing skills or rules
-
----
-
-## Skills
-
-| Skill | Purpose | Context |
-|-------|---------|---------|
-| `/start` | Begin session, load dashboard, show priorities | main |
-| `/end` | End session, save state, create daily log | main |
-| `/pulse` | Quick status overview | main |
-| `/research` | Web research and information gathering | fork |
-| `/weekly-review` | Weekly performance review and planning | main |
-| `/extend` | Add new features interactively | main |
-| `/reflect` | Cross-session pattern analysis | fork |
-
-Skills use frontmatter format:
-```yaml
----
-name: skill-name
-description: What it does
-context: fork          # fork = subagent, inline = main context
-allowed-tools: [tools]
----
-```
-
-Skills location: `.claude/skills/[name]/SKILL.md`
 
 ---
 

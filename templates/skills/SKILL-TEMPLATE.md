@@ -145,7 +145,7 @@ front of Claude without a tool call, which is how you stop a skill from guessing
 ---
 name: my-skill
 description: <what it does>. Use when user says "<phrase>", "<phrase>", "<phrase>". Do NOT use for <the nearest skill this could be confused with>.
-context: inline          # or: fork
+# context: fork          # omit to run in the main conversation
 # background: false      # fork only — set false when the user waits for the result
 # agent: general-purpose # fork only — Explore | Plan | general-purpose
 effort: medium

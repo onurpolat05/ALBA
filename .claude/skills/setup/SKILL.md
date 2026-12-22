@@ -106,8 +106,8 @@ as-is, no rename.
 
 ### 2b. Skills (scope-based)
 
-All nine skills already ship in `.claude/skills/`. Scope decides which ones get listed in the
-generated CLAUDE.md Skills table — the rest stay on disk and can be surfaced later with `/extend`.
+All nine skills already ship in `.claude/skills/`. Scope decides which ones you point out
+to the user during setup — the rest stay on disk and can be surfaced later with `/extend`.
 
 **Minimal** (core loop): `/start`, `/end`, `/pulse`, `/extend`
 

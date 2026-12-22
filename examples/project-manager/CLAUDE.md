@@ -60,36 +60,9 @@ Three-tier architecture - update as you work:
 - Session end -> create `memory/daily/YYYY-MM-DD.md`
 
 **Ask first** (needs user approval):
-- Creating new files/folders
+- Deleting files/folders outside `memory/`
 - Modifying CLAUDE.md or .claude/docs/
 - Adding/removing skills or rules
-
----
-
-## Commands
-
-| Command | Description |
-|---------|-------------|
-| `/start` | Begin session, load dashboard, show priorities and upcoming deadlines |
-| `/end` | End session, save state, create daily summary |
-| `/pulse` | Quick project status overview |
-
----
-
-## Skills
-
-| Skill | Purpose | Context |
-|-------|---------|---------|
-| `/start` | Begin session, load dashboard, show priorities | main |
-| `/end` | End session, save state, create daily log | main |
-| `/pulse` | Quick status overview | main |
-| `/research` | Market research, competitor analysis, best practices | fork |
-| `/weekly-review` | Weekly performance review and planning | main |
-| `/extend` | Add new features interactively | main |
-| `/reflect` | Cross-session pattern analysis | fork |
-
-Skills location: `.claude/skills/[name]/SKILL.md`
-Read `[skill]/SKILL.md` before using.
 
 ---
 

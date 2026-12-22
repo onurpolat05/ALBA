@@ -51,20 +51,6 @@ Detailed preferences: `memory/knowledge/preferences.md`
 
 ---
 
-## Skills
-
-| Skill | Purpose | Context |
-|-------|---------|---------|
-| `/start` | Begin session, load research priorities | main |
-| `/end` | End session, save state, create daily log | main |
-| `/pulse` | Quick status overview | main |
-| `/research` | Deep web research with structured output | fork |
-| `/weekly-review` | Weekly research progress review | main |
-| `/extend` | Add new features | main |
-| `/reflect` | Cross-session pattern analysis | fork |
-
----
-
 ## Rules
 
 Active rules:

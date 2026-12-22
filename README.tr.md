@@ -219,7 +219,7 @@ allowed-tools: [Read, Write, Glob, Grep, WebSearch, WebFetch]
 ---
 ```
 
-`context: fork` = ağır işler subagent olarak çalışır. `context: inline` = hızlı işler ana konuşmada çalışır.
+`context: fork` = ağır işler subagent olarak çalışır. `context` alanı yazılmazsa skill ana konuşmada çalışır; hızlı işler için uygundur.
 
 **`background` tuzağı.** Claude Code v2.1.218'den beri `context: fork`, varsayılan olarak `background: true` kabul ediyor — subagent kopuk çalışıyor ve sonucu, kendisini çağıran turda geri dönmüyor. O sürümden önce yazılmış her fork skill'i, tek satırı bile değişmeden davranış değiştirdi. ALBA'nın `/research` ve `/reflect` skill'leri `background: false` alanını açıkça taşıyor, çünkü siz bir soru sordunuz ve cevabını şimdi bekliyorsunuz. ALBA'nın minimum sürümünün v2.1.218 olmasının nedeni de budur.
 

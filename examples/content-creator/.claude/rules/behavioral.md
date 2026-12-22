@@ -14,7 +14,7 @@ Auto-loads from `.claude/rules/`. **This file is the authority on when to ask an
 - Analysis, review, diagnosis, recommendations
 
 ### Ask first
-- Create or delete any file or folder outside `memory/`
+- Delete any file or folder outside `memory/`
 - Modify `CLAUDE.md`, `.claude/rules/`, `.claude/settings.json`, or `.claude/docs/`
 - Destructive commands: `rm -rf`, `git reset --hard`, force push, dropping data
 - Anything that leaves the machine: sending mail, posting, calling a state-changing API
@@ -23,7 +23,7 @@ Auto-loads from `.claude/rules/`. **This file is the authority on when to ask an
 ### When genuinely uncertain
 State the assumption you would proceed under, and proceed — unless being wrong would be unsafe or would waste the work. Reserve blocking questions for that case. Asking about everything is its own failure mode.
 
-Approval for one action does not carry to the next one like it.
+Approval for one irreversible or outward-facing action does not carry to the next one like it.
 
 ---
 

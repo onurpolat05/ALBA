@@ -51,21 +51,9 @@ Read relevant files only when needed. Don't load everything into context.
 - Session end -> `memory/daily/YYYY-MM-DD.md`
 
 **Ask first** (permission required):
-- Creating new files/folders
+- Deleting files/folders outside `memory/`
 - Modifying CLAUDE.md or docs
 - Adding/removing skills
-
----
-
-## Skills
-
-| Skill | Purpose | Context |
-|-------|---------|---------|
-| `/start` | Begin session, load context, show content priorities | main |
-| `/end` | End session, save state, create summary | main |
-| `/pulse` | Quick status on content pipeline | main |
-| `/research` | Content research and trend analysis | fork |
-| `/weekly-review` | Weekly content performance review | main |
 
 ---
 
@@ -107,16 +95,6 @@ Automated responses to Claude Code events. Wired in `.claude/settings.json`, scr
 | `SessionEnd` | `session-end.sh` | Trace the session in today's log |
 
 Six scripts, one event each. Compaction recovery lives in `session-start.sh`: SessionStart fires again with source `compact`, and its output reaches Claude - PreCompact/PostCompact output does not.
-
----
-
-## Skills
-
-| Skill | Usage |
-|-------|-------|
-| `research` | Content research, trend analysis, source finding (Exa + Firecrawl) |
-
-Read `[skill]/SKILL.md` before using.
 
 ---
 
