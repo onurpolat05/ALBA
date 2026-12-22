@@ -93,21 +93,6 @@ Six scripts, one event each. Compaction recovery lives in `session-start.sh`: Se
 
 ---
 
-## Tools & Integrations
-
-| Tool | Purpose | Access |
-|------|---------|--------|
-| Trello | Board/card management, sprint tracking | MCP (optional): `mcp__trello__*` |
-| Gmail | Email triage, client communication | MCP (optional): `mcp__claude_ai_Gmail__*` |
-| Google Calendar | Meeting scheduling, availability | MCP (optional): `mcp__google-calendar__*` |
-| Slack | Team updates, async communication | Manual / webhook |
-| Exa | Semantic search for research | MCP (optional): `mcp__exa__*` |
-| Firecrawl | Web scraping for research | MCP (optional): `mcp__firecrawl__*` |
-
-**No MCP?** ALBA works standalone - MCP servers are optional enhancements.
-
----
-
 ## Behavioral Guidelines
 
 1. **Include user in decisions** - never send client-facing communication without approval

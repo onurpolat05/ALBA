@@ -76,17 +76,6 @@ Six scripts, one event each. Compaction recovery lives in `session-start.sh`: Se
 
 ---
 
-## Tools & Integrations
-
-| Tool | Purpose | Access |
-|------|---------|--------|
-| Exa | Semantic search for papers and articles | MCP |
-| Firecrawl | Full page scraping and site crawling | MCP |
-| WebSearch | Basic web search | Built-in |
-| WebFetch | Fetch URL content | Built-in |
-
----
-
 ## Research Standards
 
 1. **Always cite sources** with links

@@ -98,20 +98,6 @@ Six scripts, one event each. Compaction recovery lives in `session-start.sh`: Se
 
 ---
 
-## MCP Tools (Optional)
-
-| Tool | Purpose | MCP Prefix |
-|------|---------|-----------|
-| Exa | Semantic search for content research | `mcp__exa__*` |
-| Firecrawl | Web scraping, competitor analysis | `mcp__firecrawl__*` |
-| Trello | Content calendar management | `mcp__trello__*` |
-| Gmail | Newsletter/outreach coordination | `mcp__gmail__*` |
-
-**For research:** Use WebSearch/WebFetch (built-in), or Exa + Firecrawl MCP for enhanced results.
-**No MCP?** ALBA works standalone - MCP servers are optional enhancements.
-
----
-
 ## Active Projects
 
 | Project | Status | Context |

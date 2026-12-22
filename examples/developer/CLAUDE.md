@@ -84,20 +84,6 @@ Six scripts, one event each. Compaction recovery lives in `session-start.sh`: Se
 
 ---
 
-## Tools & Integrations
-
-| Tool | Purpose | Access |
-|------|---------|--------|
-| GitHub | Code hosting, PRs, issues | CLI (`gh`) |
-| Trello | Task management | MCP (optional) |
-| Slack | Team communication | MCP (optional) |
-| Exa | Semantic search | MCP (optional) |
-| Firecrawl | Web scraping | MCP (optional) |
-
-**No MCP?** ALBA works standalone - MCP servers are optional enhancements.
-
----
-
 ## Behavioral Guidelines
 
 1. **Include user in decisions** - don't decide alone on irreversible actions

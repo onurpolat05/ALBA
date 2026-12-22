@@ -69,17 +69,6 @@ Six scripts, one event each. Compaction recovery lives in `session-start.sh`: Se
 
 ---
 
-## Tools & Integrations
-
-| Tool | Purpose | Access |
-|------|---------|--------|
-| Trello | Project boards, client tracking | MCP |
-| Gmail | Client communication | MCP |
-| Google Calendar | Meetings, deadlines | MCP |
-| GitHub | Code repos | CLI |
-
----
-
 ## Behavioral Guidelines
 
 1. **Deadlines are sacred** - always warn about approaching dates

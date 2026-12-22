@@ -103,8 +103,7 @@ See `templates/rules/` for examples.
 1. Check if MCP server is already configured (try listing tools)
 2. If not configured: guide through authentication setup
 3. Create helper skill for common operations
-4. Add to CLAUDE.md Tools & Integrations table
-5. Test the connection
+4. Test the connection
 
 ## Step 3: Verify
 
