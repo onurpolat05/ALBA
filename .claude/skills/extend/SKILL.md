@@ -78,7 +78,9 @@ Types:
    `bash ` prefix lets the script run without an executable bit (Windows, fresh clones). For a
    hook that guards something, add `"onFailure": "block"` so a crash or timeout blocks the action
    instead of letting it through.
-5. Test by triggering the event
+5. Add a row to the Hooks table in CLAUDE.md (event, script, purpose). Hooks are not discoverable,
+   so that table is the only inventory of what runs automatically
+6. Test by triggering the event
 
 See `templates/hooks/` for examples.
 
